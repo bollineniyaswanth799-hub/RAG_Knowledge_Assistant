@@ -1,0 +1,30 @@
+# Secrets and local environment
+.env
+.venv/
+venv/
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env*
+!frontend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data and vector database
+data/*
+!data/.gitkeep
+chroma/
+*.sqlite3
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
